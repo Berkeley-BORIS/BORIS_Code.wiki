@@ -4,8 +4,10 @@ Welcome to the BerkeleyVisionStats wiki!
 
 git help: lists main git commands
 
-git help *command name*: man file for that command
+git help xxx: man file for that command
 
 git status: tells you if you have anything to commit, and which branch you are on
 
 git branch: lists all current branches
+
+git branch -d xxx: delete a branch
