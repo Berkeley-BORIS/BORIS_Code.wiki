@@ -24,7 +24,7 @@ git checkout -b xxx: creates and checks out new branch
 
 git add xxx: add files to tracking
 
-git commit: commit tracked changes
+git commit -m "xxx": commit tracked changes with a message
  
 git push/pull: push committed changes and pull from repo
 
