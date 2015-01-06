@@ -1,0 +1,9 @@
+Welcome to the BerkeleyVisionStats wiki!
+
+# General git commands
+
+git help: lists main git commands
+
+git help *command name*: man file for that command
+
+git status: tells you if you have anything to commit, and which branch you are on
