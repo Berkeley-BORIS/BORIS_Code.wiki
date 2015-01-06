@@ -13,3 +13,6 @@ git branch: lists all current branches
 git branch xxx: create a branch
 
 git branch -d xxx: delete a branch
+git checkout xxx: check out that branch
+
+it checkout -b xxx: creates and checks out new branch
