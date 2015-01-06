@@ -8,6 +8,8 @@ git help: lists main git commands
 
 git help xxx: man file for that command
 
+git clone url: clone github repository
+
 git status: tells you if you have anything to commit, and which branch you are on
 
 git branch: lists all current branches
