@@ -10,4 +10,6 @@ git status: tells you if you have anything to commit, and which branch you are o
 
 git branch: lists all current branches
 
+git branch xxx: create a branch
+
 git branch -d xxx: delete a branch
