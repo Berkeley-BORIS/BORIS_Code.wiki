@@ -1,6 +1,6 @@
 Welcome to the BerkeleyVisionStats wiki!
 
-## # General git commands
+## General git commands
 
 Note: navigate to repository local directory
 
@@ -23,3 +23,8 @@ git checkout -b xxx: creates and checks out new branch
 git push/pull: push committed changes and pull from repo
 
 git push origin xxx: push new empty branch to repo
+
+## Usage
+
+data for gaze positions is in the separate BerkeleyVisionStatsGazeData repo:
+https://github.com/eacooper/BerkeleyVisionStatsGazeData
