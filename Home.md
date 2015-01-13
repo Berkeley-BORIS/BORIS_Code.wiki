@@ -50,6 +50,10 @@ conda create -n XXX ipython ipython-notebook ipython-qtconsole: example call to 
 
 source activate XXX: activate your new environment (must be in bash, run first in terminal)
 
+conda config --add channels bwsprague: add Bill's condo channel
+
+conda install bvs: installs bvs and all dependencies to the current environment
+
 ## Usage
 
 data for gaze positions is in the separate BerkeleyVisionStatsGazeData repo:
