@@ -32,6 +32,14 @@ git push origin xxx: push edits in branch to repo
 
 git pull: pull from repo
 
+## Anaconda/Conda
+
+Anaconda is the python distribution that we use, comes with most modules a scientist might want to use
+Conda is a tool downloaded as part of the Anaconda distribution. It lets you set up virtual environments that are isolated from the rest of your system. It also makes it easy to install all of the dependencies you need on a new machine.
+
+
+###
+
 
 ## Usage
 
