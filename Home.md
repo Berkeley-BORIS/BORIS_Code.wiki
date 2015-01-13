@@ -46,6 +46,10 @@ conda info -e: lists condo environments
 
 conda list: lists the packages installed in the current environment
 
+conda create -n XXX ipython ipython-notebook ipython-qtconsole: example call to create a new environment (XXX) with the ipython stuff
+
+source activate XXX: activate your new environment
+
 ## Usage
 
 data for gaze positions is in the separate BerkeleyVisionStatsGazeData repo:
