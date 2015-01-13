@@ -38,8 +38,13 @@ Anaconda is the python distribution that we use, comes with most modules a scien
 Conda is a tool downloaded as part of the Anaconda distribution. It lets you set up virtual environments that are isolated from the rest of your system. It also makes it easy to install all of the dependencies you need on a new machine.
 
 
-###
+### commands
 
+conda info: information about your installation
+
+conda info -e: lists condo environments
+
+conda list: lists the packages installed in the current environment
 
 ## Usage
 
