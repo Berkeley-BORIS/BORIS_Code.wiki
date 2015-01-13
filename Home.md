@@ -48,7 +48,7 @@ conda list: lists the packages installed in the current environment
 
 conda create -n XXX ipython ipython-notebook ipython-qtconsole: example call to create a new environment (XXX) with the ipython stuff
 
-source activate XXX: activate your new environment (must be in bash)
+source activate XXX: activate your new environment (must be in bash, run first in terminal)
 
 ## Usage
 
