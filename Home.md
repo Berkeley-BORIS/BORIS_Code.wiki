@@ -54,6 +54,8 @@ conda config --add channels bwsprague: add Bill's condo channel
 
 conda install bvs: installs bvs and all dependencies to the current environment
 
+python setup.py install: shouldn't need anymore once on binstar
+
 ## Usage
 
 data for gaze positions is in the separate BerkeleyVisionStatsGazeData repo:
