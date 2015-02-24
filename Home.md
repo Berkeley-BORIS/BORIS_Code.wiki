@@ -56,6 +56,8 @@ conda install boris: installs boris and all dependencies to the current environm
 
 python setup.py install: shouldn't need anymore once on binstar
 
+if developing code, python setup.py develop
+
 ## Usage
 
 data for gaze positions is in the separate BerkeleyVisionStatsGazeData repo:
