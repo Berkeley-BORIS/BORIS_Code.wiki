@@ -54,7 +54,7 @@ conda config --add channels bwsprague: add Bill's condo channel
 
 conda install boris: installs boris and all dependencies to the current environment
 
-python setup.py develop: shouldn't need anymore once on binstar
+python setup.py install: shouldn't need anymore once on binstar
 
 ## Usage
 
