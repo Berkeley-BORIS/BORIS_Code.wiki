@@ -42,7 +42,7 @@ Conda is a tool downloaded as part of the Anaconda distribution. It lets you set
 
 conda info: information about your installation
 
-conda info -e: lists condo environments
+conda info -e: lists conda environments
 
 conda list: lists the packages installed in the current environment
 
@@ -50,7 +50,7 @@ conda create -n XXX ipython ipython-notebook ipython-qtconsole: example call to 
 
 source activate XXX: activate your new environment (must be in bash, run first in terminal)
 
-conda config --add channels bwsprague: add Bill's condo channel
+conda config --add channels bwsprague: add Bill's conda channel
 
 conda install boris: installs boris and all dependencies to the current environment
 
