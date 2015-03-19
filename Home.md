@@ -48,6 +48,8 @@ conda list: lists the packages installed in the current environment
 
 conda create -n XXX ipython ipython-notebook ipython-qtconsole: example call to create a new environment (XXX) with the ipython stuff
 
+conda create -n boris --file=conda_requirements.txt: do from BORIS code directory to create boris anaconda environment
+
 source activate XXX: activate your new environment (must be in bash, run first in terminal)
 
 conda config --add channels bwsprague: add Bill's conda channel
@@ -58,6 +60,9 @@ python setup.py install: shouldn't need anymore once on binstar
 
 if developing code, python setup.py develop
 
+source deactivate: return to basic terminal
+
+conda remove --all -n XXX: erasing that environment
 ## Usage
 
 data for gaze positions is in the separate BerkeleyVisionStatsGazeData repo:
