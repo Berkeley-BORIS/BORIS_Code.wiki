@@ -46,13 +46,13 @@ conda info -e: lists conda environments
 
 conda list: lists the packages installed in the current environment
 
+conda config --add channels bwsprague: add Bill's conda channel
+
 conda create -n XXX ipython ipython-notebook ipython-qtconsole: example call to create a new environment (XXX) with the ipython stuff
 
 conda create -n boris --file=conda_requirements.txt: do from BORIS code directory to create boris anaconda environment
 
 source activate XXX: activate your new environment (must be in bash, run first in terminal)
-
-conda config --add channels bwsprague: add Bill's conda channel
 
 conda install boris: installs boris and all dependencies to the current environment
 
